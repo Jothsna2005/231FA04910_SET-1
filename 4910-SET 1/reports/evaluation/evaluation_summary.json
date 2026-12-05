@@ -1,0 +1,36 @@
+{
+  "best_model": "Random Forest",
+  "selection_criteria": "fail_class f1_score, fail_class recall, macro_f1, accuracy",
+  "models": [
+    {
+      "model_name": "Logistic Regression",
+      "positive_class": "fail",
+      "accuracy": 0.73,
+      "precision": 0.9714,
+      "recall": 0.7312,
+      "f1_score": 0.8344,
+      "pass_precision": 0.1667,
+      "pass_recall": 0.7143,
+      "pass_f1_score": 0.2703,
+      "macro_f1": 0.5523,
+      "roc_auc": 0.7573,
+      "confusion_matrix": [[68, 25], [2, 5]],
+      "mlflow_run_id": "9100c8b276374aa383d98f0b397ed34b"
+    },
+    {
+      "model_name": "Random Forest",
+      "positive_class": "fail",
+      "accuracy": 0.87,
+      "precision": 0.9444,
+      "recall": 0.914,
+      "f1_score": 0.929,
+      "pass_precision": 0.2,
+      "pass_recall": 0.2857,
+      "pass_f1_score": 0.2353,
+      "macro_f1": 0.5821,
+      "roc_auc": 0.722,
+      "confusion_matrix": [[85, 8], [5, 2]],
+      "mlflow_run_id": "1a58af5e91974623a219fa83436e2b95"
+    }
+  ]
+}
