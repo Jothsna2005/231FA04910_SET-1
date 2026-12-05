@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+        fail       0.94      0.91      0.93        93
+        pass       0.12      0.29      0.17         7
+
+    accuracy                           0.87       100
+   macro avg       0.53      0.60      0.55       100
+weighted avg       0.89      0.87      0.88       100
